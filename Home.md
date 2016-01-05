@@ -2,7 +2,9 @@
 
 Confit is a web-tool generation tool - much easy, so meta.
 
-Confit asks you a series of questions and creates a build-process 
+Confit asks you a series of questions and creates a build-process.
+
+Open Source status: https://odecee.atlassian.net/wiki/display/ILAB/Open+Source+Project+Status
 
 # Goals
 * Capture typical project configuration in a technology-independent format, to allow easy migration of your project tools from old-toolset to new-toolset
